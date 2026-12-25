@@ -1,66 +1,20 @@
-<img width="2048" height="768" alt="Guestpost CC It SEO Growth Banner" src="https://github.com/user-attachments/assets/051d0d6f-7b3f-4795-a756-7f79e8846f25" />
+# Guestpost CC It | Guest Posting Portfolio
 
-# 🚀 Guestpost CC It
+**Your Trusted Guest Posting & Link Building Partner**
 
-### Your Trusted Guest Posting & Link Building Partner
+Guestpost CC It helps SEO agencies, freelancers, businesses, and website owners find guest posting and link-building opportunities.
 
-Welcome to **Guestpost CC It**, your partner in quality guest posting, strategic link building, and SEO growth.
+## Explore This Portfolio
+- [Website Inventory (212 websites)](website-inventory.md)
+- [Services](services.md)
+- [Available Niches](available-niches.md)
+- [Publishing Process](publishing-process.md)
+- [Contact](contact.md)
+- [FAQ](faq.md)
 
-We help businesses, SEO agencies, freelancers, and website owners strengthen their online presence through relevant guest post placements and link-building solutions.
+## Contact
+- **Website:** https://guestpost.cc
+- **Email:** Hello@guestpost.cc
+- **GitHub:** https://github.com/guestpostccit
 
-🌐 **Website:** https://guestpost.cc  
-📧 **Email:** Hello@guestpost.cc
-
----
-
-## 💼 Our Services
-
-| Service | Description |
-|---|---|
-| Guest Posting | Quality guest post placements |
-| Link Building | Strategic backlink solutions |
-| Link Insertion | Contextual link placements |
-| SEO Content | SEO-friendly article writing |
-| Digital Marketing | Online growth solutions |
-| Reseller Services | Bulk orders and reseller support |
-
-## ⭐ Why Work With Us?
-
-- Niche-relevant website opportunities
-- DoFollow backlink options
-- Permanent placement options
-- SEO-friendly content
-- Manual outreach
-- Fast publishing options
-- Bulk and reseller discounts
-- Dedicated customer support
-
-## 🎯 Our Mission
-
-Our mission is to help businesses and SEO professionals build a stronger digital presence through quality content, relevant backlinks, and reliable guest posting solutions.
-
-## 🤝 Who We Work With
-
-- SEO Agencies
-- Digital Marketing Agencies
-- Freelance SEO Professionals
-- Website Owners
-- Bloggers and Publishers
-- Link Building Resellers
-
-## 📩 Get In Touch
-
-Looking for guest posting or link-building opportunities?
-
-Let's work together!
-
-- 🌍 Website: https://guestpost.cc
-- 📧 Email: Hello@guestpost.cc
-- 🐙 GitHub: https://github.com/guestpostccit
-
----
-
-### Guestpost CC It
-**Quality Guest Posts. Powerful Backlinks. Better SEO Growth.**
-
-© Guestpost CC It. All Rights Reserved.
+**Inventory note:** Metrics and availability are reproduced from the supplied 2026 spreadsheet and may change. Confirm current metrics, price, link attributes, placement terms, and publishing time before ordering. Adult websites are not accepted.
